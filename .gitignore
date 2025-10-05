@@ -1,0 +1,8 @@
+build
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+.vscode
