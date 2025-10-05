@@ -4,8 +4,6 @@
 #include <opencv2/opencv.hpp>
 #include <Magick++.h>
 
-
-
 int main(int argc, char* argv[])
 {
     if (argc < 3) {
